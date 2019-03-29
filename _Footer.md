@@ -1,0 +1,1 @@
+[Satoru Nakamura](https://researchmap.jp/nakamura.satoru/).
