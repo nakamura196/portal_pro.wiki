@@ -9,3 +9,8 @@
   * [統合クエリ結果の可視化](https://nakamura196.github.io/portal_pro/fedquery)
 * [Map Search](https://nakamura196.github.io/portal_pro/map)
 * [Timeline](https://nakamura196.github.io/portal_pro/timeline)
+* [出現頻度の可視化](https://nakamura196.github.io/portal_pro/freq)
+* [エンティ一覧](https://nakamura196.github.io/portal_pro/entity)
+* ヒストグラム
+  * [コレクション](https://nakamura196.github.io/portal_pro/collections)
+  * [機関](https://nakamura196.github.io/portal_pro/providers)
