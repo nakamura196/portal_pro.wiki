@@ -1,3 +1,8 @@
+# Virtual 3D gallery using IIIF and Three.js
+* [Demo](https://nakamura196.github.io/portal_pro/js/three/)
+  * 『[田中芳男・博物学コレクション・捃拾帖 一](https://iiif.dl.itc.u-tokyo.ac.jp/repo/s/tanaka/document/d230f1f8-5929-4138-bb28-1108d77fd32a)』（東京大学総合図書館所蔵）を改変
+  * 参考: [How to create a virtual 3D gallery using IIIF and Three.js](https://blog.cogapp.com/how-to-create-a-virtual-3d-gallery-using-iiif-and-three-js-ad6766e45d3f)
+
 # Unity
 * [Obstacle Run](https://nakamura196.github.io/portal_pro/unity/or/) - 『田中芳男・博物学コレクション・捃拾帖 四二 p.100』（東京大学総合図書館所蔵）を改変
 * [Breakout](https://nakamura196.github.io/portal_pro/unity/breakout/) - 『田中芳男・博物学コレクション・捃拾帖 四八 p.174』（東京大学総合図書館所蔵）を改変
