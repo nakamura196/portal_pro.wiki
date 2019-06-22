@@ -8,7 +8,7 @@
 
 <table>
     <tr valign="top">
-        <td width="50%"><a href="https://nakamura196.github.io/portal_pro/kwitem-frequency/">キーワードの年別出現回数</a><br>アイテムタイトルもしくは文字列値に含まれるキーワードを検索し、年別にグラフ化<br/><br><a href="https://nakamura196.github.io/portal_pro/kwitem-frequency/"><img width="100%" src="http://d3js.org/ex/bubble.png"></a></td>
+        <td width="50%"><a href="https://nakamura196.github.io/portal_pro/kwitem-frequency/">キーワードの年別出現回数</a><br>アイテムタイトルもしくは文字列値に含まれるキーワードを検索し、年別にグラフ化<br/><br><a href="https://nakamura196.github.io/portal_pro/kwitem-frequency/"><img width="100%" src="https://github.com/nakamura196/portal_pro/wiki/images/kwitem-frequency.png"></a></td>
         <td width="50%">Bubble Chart<br><br><a href="https://observablehq.com/@d3/bubble-chart"><img width="100%" src="http://d3js.org/ex/bubble.png"></a></td>
     </tr>
     </table>
