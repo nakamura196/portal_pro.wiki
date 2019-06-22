@@ -12,6 +12,10 @@
         <td width="50%"><a href="https://nakamura196.github.io/portal_pro/kwitem-frequency/">キーワードの年別出現回数</a><br>アイテムタイトルもしくは文字列値に含まれるキーワードを検索し、年別にグラフ化<br/><br><a href="https://nakamura196.github.io/portal_pro/kwitem-frequency/"><img width="100%" src="https://github.com/nakamura196/portal_pro/wiki/images/kwitem-frequency.png"></a></td>
         <td width="50%"><a href="https://diyhistory.org/public/portal_pro/iiif-manifest.php">IIIFマニフェスト検索</a><br>東京大学学術資産等アーカイブズポータルに登録されているIIIFマニフェストを検索し、IIIFコレクションを生成<br/><br><a href="https://diyhistory.org/public/portal_pro/iiif-manifest.php"><img width="100%" src="https://github.com/nakamura196/portal_pro/wiki/images/iiif-manifest.png"></a></td>
     </tr>
+<tr valign="top">
+        <td width="50%"><a href="https://nakamura196.github.io/portal_pro/fedquery">外部エンドポイント（Japan Search）との統合クエリ</a><br/>タイトルに田中芳男を含む資料 <a href="#">クエリ実行</a><br/><br><a href="https://nakamura196.github.io/portal_pro/fedquery"><img width="100%" src="https://github.com/nakamura196/portal_pro/wiki/images/fedquery.png"></a></td>
+        <td width="50%"><a href="https://diyhistory.org/public/portal_pro/iiif-manifest.php">IIIFマニフェスト検索</a><br>東京大学学術資産等アーカイブズポータルに登録されているIIIFマニフェストを検索し、IIIFコレクションを生成<br/><br><a href="https://diyhistory.org/public/portal_pro/iiif-manifest.php"><img width="100%" src="https://github.com/nakamura196/portal_pro/wiki/images/iiif-manifest.png"></a></td>
+    </tr>
     </table>
 
 * [キーワードの年別出現回数](https://nakamura196.github.io/portal_pro/kwitem-frequency/) - Online: アイテムタイトルもしくは文字列値に含まれるキーワードを検索し、年別にグラフ化
