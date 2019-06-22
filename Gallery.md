@@ -1,4 +1,5 @@
 # UTokyo Digital Archives Project Pro
+東京大学学術資産等アーカイブズポータル（アーカイブズポータル）が提供するAPIを用いた可視化例を紹介するサイトです。アーカイブズポータルのAPIに関する説明は<a href="https://da.dl.itc.u-tokyo.ac.jp/portal/help/api">こちら</a>をご確認ください。
 
 [Japan Search 非公式サポートページ](https://www.kanzaki.com/works/ld/jpsearch/)を参考に作成しています。
 
@@ -9,7 +10,7 @@
 <table>
     <tr valign="top">
         <td width="50%"><a href="https://nakamura196.github.io/portal_pro/kwitem-frequency/">キーワードの年別出現回数</a><br>アイテムタイトルもしくは文字列値に含まれるキーワードを検索し、年別にグラフ化<br/><br><a href="https://nakamura196.github.io/portal_pro/kwitem-frequency/"><img width="100%" src="https://github.com/nakamura196/portal_pro/wiki/images/kwitem-frequency.png"></a></td>
-        <td width="50%">Bubble Chart<br><br><a href="https://observablehq.com/@d3/bubble-chart"><img width="100%" src="http://d3js.org/ex/bubble.png"></a></td>
+        <td width="50%"><a href="https://diyhistory.org/public/portal_pro/iiif-manifest.php">IIIFマニフェスト検索</a><br>東京大学学術資産等アーカイブズポータルに登録されているIIIFマニフェストを検索し、IIIFコレクションを生成<br/><br><a href="https://diyhistory.org/public/portal_pro/iiif-manifest.php"><img width="100%" src="https://github.com/nakamura196/portal_pro/wiki/images/iiif-manifest.png"></a></td>
     </tr>
     </table>
 
