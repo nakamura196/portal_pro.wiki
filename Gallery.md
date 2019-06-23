@@ -39,15 +39,16 @@
 * [Snorql for UTokyo Academic Archives Portal](https://nakamura196.github.io/portal_pro/snorql/) - ブラウザ用SPARQLインターフェイス
 
 ## データセット
-* [IIIF Collection](https://github.com/nakamura196/portal_pro/blob/master/docs/data/collection.json) - Batch
+* [IIIF Collection](https://github.com/nakamura196/portal_pro/blob/master/docs/data/collection.json)
 * [IIIF Collectionの閲覧](http://kanzaki.com/works/2016/pub/image-annotator?u=https://raw.githubusercontent.com/nakamura196/portal_pro/master/docs/data/collection.json) - Image Annotator（神崎正英氏作成）を用いてIIIF Collectionを閲覧する
 
 ## その他
 
-* [Unity・3D・AR](https://github.com/nakamura196/portal_pro/wiki/Unity%E3%83%BB3D%E3%83%BBAR) - Online
+<table>
+    <tr valign="top">
+        <td width="50%"><a href="https://github.com/nakamura196/portal_pro/wiki/Unity%E3%83%BB3D%E3%83%BBAR#virtual-3d-gallery-using-iiif-and-threejs">Virtual 3D gallery using IIIF and Three.js<br/><br><a href="https://github.com/nakamura196/portal_pro/wiki/Unity%E3%83%BB3D%E3%83%BBAR#virtual-3d-gallery-using-iiif-and-threejs"><img width="100%" src="https://github.com/nakamura196/portal_pro/wiki/images/test.mov.gif"></a></td>
+        <td width="50%"><a href="https://github.com/nakamura196/portal_pro/wiki/Unity%E3%83%BB3D%E3%83%BBAR#ar">AR<br/><br><a href="https://github.com/nakamura196/portal_pro/wiki/Unity%E3%83%BB3D%E3%83%BBAR#ar"><img width="100%" src="https://github.com/nakamura196/portal_pro/wiki/images/demo.png"></a></td>
+    </tr>
+</table>
 
-## License
-
-[![CC BY](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by.svg)](https://creativecommons.org/licenses/by/4.0/)
-
-To the extent possible under law, all contributors waive all copyright and related neighboring rights to this work.
+* [Unity・3D・AR](https://github.com/nakamura196/portal_pro/wiki/Unity%E3%83%BB3D%E3%83%BBAR)
