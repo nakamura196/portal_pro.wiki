@@ -22,7 +22,7 @@
 <img src="https://github.com/nakamura196/portal_pro/wiki/images/qr.png" width="300px"/>
 
 * マーカー
-<img src="https://github.com/nakamura196/portal_pro/wiki/images/HIRO.jpg" width="300px"/>
+<img src="https://jeromeetienne.github.io/AR.js/data/images/HIRO.jpg" width="300px"/>
 
 * デモ
 <img src="https://github.com/nakamura196/portal_pro/wiki/images/demo.png" width="300px"/>
