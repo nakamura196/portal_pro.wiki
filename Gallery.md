@@ -24,7 +24,10 @@
 </tr>
 <tr valign="top">
         <td width="50%"><a href="https://observablehq.com/@nakamura196/zoomable-circle-packing">Zoomable Circle Packing</a><br>資料種別、コレクション、提供部局の関係の可視化<br/><br><a href="https://observablehq.com/@nakamura196/zoomable-circle-packing"><img width="100%" src="https://camo.githubusercontent.com/428c04c95f2a18ce7178d9d6135f1eab8df10ebd/687474703a2f2f64336a732e6f72672f65782f7061636b2e706e67"/></a></td>
-        <td width="50%"><a href="https://observablehq.com/@nakamura196/nested-treemap">Nested Treemap</a><br>資料種別、コレクション、提供部局の関係の可視化<br/><br><a href="https://observablehq.com/@nakamura196/nested-treemap"></a></td>
+        <td width="50%"><a href="https://observablehq.com/@nakamura196/nested-treemap">Nested Treemap</a><br>資料種別、コレクション、提供部局の関係の可視化<br/><br><a href="https://observablehq.com/@nakamura196/nested-treemap"><img width="100%" src="https://camo.githubusercontent.com/e6612268ca90a8c2f6d1da62f85d7d86616c37de/687474703a2f2f64336a732e6f72672f65782f747265656d61702e706e67"/></a></td>
+    </tr>
+<tr valign="top">
+        <td width="50%"><a href="https://observablehq.com/@nakamura196/zoomable-icicle">Zoomable Icicle</a><br>資料種別、コレクション、提供部局の関係の可視化<br/><br><a href="https://observablehq.com/@nakamura196/zoomable-icicle"><img width="100%" src="https://camo.githubusercontent.com/48f41725f95dad3f65f65e5f47c1b70e932be48c/687474703a2f2f64336a732e6f72672f65782f706172746974696f6e2d7a6f6f6d2e706e67"/></a></td>
     </tr>
     </table>
 
