@@ -16,10 +16,20 @@
     </table>
 
 * ヒストグラム
-  * [コレクション](https://nakamura196.github.io/portal_pro/collections) - Online
-  * [機関](https://nakamura196.github.io/portal_pro/providers) - Online
-  * [種別](https://nakamura196.github.io/portal_pro/types) - Online
-* [Google Cloud Natural Language API](https://cloud.google.com/natural-language/?hl=ja)の利用 - Batch
+  * [コレクション](https://nakamura196.github.io/portal_pro/collections)
+  * [機関](https://nakamura196.github.io/portal_pro/providers)
+  * [種別](https://nakamura196.github.io/portal_pro/types)
+
+### Batch
+
+<table>
+    <tr valign="top">
+        <td width="50%"><a href="https://nakamura196.github.io/vis_ut/">Visualization powered by Public Domain Release 2016 - The New York Public Library<br/><br><a href="https://nakamura196.github.io/vis_ut/"><img width="100%" src="https://camo.githubusercontent.com/5ec90c347bbe777763daa83efacfbe084d6239eb/68747470733a2f2f7075626c6963646f6d61696e2e6e79706c2e6f72672f70642d76697375616c697a6174696f6e2f696d672f70645f62616e6e65725f6d61676e69666965642e706e67"></a></td>
+        <td width="50%"><a href="https://nakamura196.github.io/portal_pro/wordcloud">Word Cloud<br/><br><a href="https://nakamura196.github.io/portal_pro/wordcloud"><img width="100%" src="https://camo.githubusercontent.com/f2c71c540f16e8cc81cde8afbff95dd8b6c23ee1/687474703a2f2f64336a732e6f72672f65782f636c6f75642e706e67"></a></td>
+    </tr>
+</table>
+
+* [Google Cloud Natural Language API](https://cloud.google.com/natural-language/?hl=ja)の利用
   * [Map Search](https://nakamura196.github.io/portal_pro/map)
   * [Timeline](https://nakamura196.github.io/portal_pro/timeline)
   * [エンティ一覧](https://nakamura196.github.io/portal_pro/entity)
