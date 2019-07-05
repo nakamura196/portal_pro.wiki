@@ -46,10 +46,11 @@
     </tr>
 </table>
 
-* [Google Cloud Natural Language API](https://cloud.google.com/natural-language/?hl=ja)の利用
-  * [Map Search](https://nakamura196.github.io/portal_pro/map)
-  * [Timeline](https://nakamura196.github.io/portal_pro/timeline)
-  * [エンティ一覧](https://nakamura196.github.io/portal_pro/entity)
+### [Google Cloud Natural Language API](https://cloud.google.com/natural-language/?hl=ja)の利用
+
+* [Map Search](https://nakamura196.github.io/portal_pro/map)
+* [Timeline](https://nakamura196.github.io/portal_pro/timeline)
+* [エンティ一覧](https://nakamura196.github.io/portal_pro/entity)
 
 ## その他
 
