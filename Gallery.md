@@ -30,6 +30,9 @@
         <td width="50%"><a href="https://observablehq.com/@nakamura196/zoomable-icicle">Zoomable Icicle</a><br>資料種別、コレクション、提供部局の関係の可視化<br/><br><a href="https://observablehq.com/@nakamura196/zoomable-icicle"><img width="100%" src="https://camo.githubusercontent.com/48f41725f95dad3f65f65e5f47c1b70e932be48c/687474703a2f2f64336a732e6f72672f65782f706172746974696f6e2d7a6f6f6d2e706e67"/></a></td>
 <td width="50%"><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/calendar/#/">カレンダー検索</a><br/><br><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/calendar/#/"><img width="100%" src="https://fullcalendar.io/docs/showNonCurrentDates-false.png"/></a></td>
     </tr>
+<tr valign="top">
+        <td width="50%"><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/poster/#/">ポスター検索</a><br>東京大学学術資産等アーカイブズポータルで公開されているポスターを一覧できます。<br/><br><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/poster/#/"><img width="100%" src="https://da.dl.itc.u-tokyo.ac.jp/portal/sites/default/files/styles/thumbnail/public/2019-05/1332748029645.jpg"/></a></td>
+    </tr>
     </table>
 
 * ヒストグラム
@@ -43,6 +46,9 @@
     <tr valign="top">
         <td width="50%"><a href="https://nakamura196.github.io/vis_ut/">Visualization powered by Public Domain Release 2016 - The New York Public Library<br/><br><a href="https://nakamura196.github.io/vis_ut/"><img width="100%" src="https://camo.githubusercontent.com/5ec90c347bbe777763daa83efacfbe084d6239eb/68747470733a2f2f7075626c6963646f6d61696e2e6e79706c2e6f72672f70642d76697375616c697a6174696f6e2f696d672f70645f62616e6e65725f6d61676e69666965642e706e67"></a></td>
         <td width="50%"><a href="https://nakamura196.github.io/portal_pro/wordcloud">Word Cloud<br/><br><a href="https://nakamura196.github.io/portal_pro/wordcloud"><img width="100%" src="https://camo.githubusercontent.com/f2c71c540f16e8cc81cde8afbff95dd8b6c23ee1/687474703a2f2f64336a732e6f72672f65782f636c6f75642e706e67"></a></td>
+    </tr>
+<tr valign="top">
+        <td width="50%"><a href="http://portal-i.dl.itc.u-tokyo.ac.jp/#/">UTDA画像検索</a><br/>東京大学学術資産等アーカイブズポータルで公開されている画像を検索できます。<br><a href="http://portal-i.dl.itc.u-tokyo.ac.jp/#/"><img width="100%" src="http://portal-i.dl.itc.u-tokyo.ac.jp/static/img/bg7.231d4fce.jpg"></a></td>
     </tr>
 </table>
 
