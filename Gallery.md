@@ -51,6 +51,9 @@
         <td width="50%"><a href="http://portal-i.dl.itc.u-tokyo.ac.jp/#/">UTDA画像検索</a><br/>東京大学学術資産等アーカイブズポータルで公開されている画像を検索できます。<br><br><a href="http://portal-i.dl.itc.u-tokyo.ac.jp/#/"><img width="100%" src="http://portal-i.dl.itc.u-tokyo.ac.jp/static/img/bg7.231d4fce.jpg"></a></td>
         <td width="50%"><a href="https://nakamura196.github.io/portal_pro/transitions">Image Transitions with D3 + Primitive<br/><br><a href="https://nakamura196.github.io/portal_pro/transitions"><img width="100%" src="https://raw.githubusercontent.com/wiki/nakamura196/portal_pro/images/transitions.gif"></a></td>
     </tr>
+<tr valign="top">
+        <td width="50%"><a href="http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://nakamura196.github.io/portal_pro/mosaic/output/manifest.json&sidePanelOptions=on">Photo Mosaic</a><br><br><a href="http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://nakamura196.github.io/portal_pro/mosaic/output/manifest.json&sidePanelOptions=on"><img width="100%" src="https://raw.githubusercontent.com/wiki/nakamura196/portal_pro/images/mosaic.gif"></a></td>
+    </tr>
 </table>
 
 ### [Google Cloud Natural Language API](https://cloud.google.com/natural-language/?hl=ja)の利用
