@@ -75,7 +75,7 @@
     * 結果: 
 
         * [IIIF Curation Comparison](http://iiif.nakamurasatoru.com/comp2/#/?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256)
-        * [Storiiies: Dynamic click-through](https://storiiies.cogapp.com/viewer?manifest=https://api.myjson.com/bins/1gkzpc)
-        * [Storiiies: Linear single page](https://storiiies.cogapp.com/basic?manifest=https://api.myjson.com/bins/1gkzpc)
-        * [Image Annotator](http://www.kanzaki.com/works/2016/pub/image-annotator?u=https://api.myjson.com/bins/1gkzpc)
+        * [Storiiies: Dynamic click-through](https://storiiies.cogapp.com/viewer?manifest=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
+        * [Storiiies: Linear single page](https://storiiies.cogapp.com/basic?manifest=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
+        * [Image Annotator](http://www.kanzaki.com/works/2016/pub/image-annotator?u=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
        
