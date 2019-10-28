@@ -8,8 +8,8 @@
     * 目的: 千字文のテキストデータを画像と関連づけて表示する。
     * 手法: IIIF, TEI
     * 結果: 
-        * IIIF & TEI Viewer: https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/uparl/text/xml/4766a434-369e-4c07-8f28-39dc0989f19b.xml&textDirection=vertical#dest_pos
-        * IIIF Annotations: [TBA]
+        * [IIIF & TEI Viewer](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/uparl/text/xml/4766a434-369e-4c07-8f28-39dc0989f19b.xml&textDirection=vertical#dest_pos)
+        * IIIF Annotations
 
 ### 総合図書館
 
@@ -26,8 +26,8 @@
     * 目的: 翻刻テキストを画像と関連づけて表示する。
     * 手法: IIIF, TEI
     * 結果: 
-        * IIIF & TEI Viewer: https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/naoe/text/xml/daaf81b0-f1a7-435c-9216-a8fb56390887.xml&textDirection=vertical#dest_pos
-        * IIIF Annotations: http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/8/manifest.json&annotationState=on
+        * [IIIF & TEI Viewer](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/naoe/text/xml/daaf81b0-f1a7-435c-9216-a8fb56390887.xml&textDirection=vertical#dest_pos)
+        * [IIIF Annotations](http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/8/manifest.json&annotationState=on)
 
 
 #### 明・弘治十八年八月二十日勅命
@@ -35,14 +35,14 @@
     * 目的: 翻刻テキストを画像と関連づけて表示する。
     * 手法: IIIF, TEI
     * 結果: 
-        * IIIF & TEI Viewer（アノテーション付き）: https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/chokumei/text/xml/43f80fa0-cc5d-45fe-9dee-152196995b92.xml&textDirection=vertical#dest_pos
-        * IIIF Annotations: http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/1/manifest.json&annotationState=on
+        * [IIIF & TEI Viewer（アノテーション付き）]( https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/chokumei/text/xml/43f80fa0-cc5d-45fe-9dee-152196995b92.xml&textDirection=vertical#dest_pos)
+        * [IIIF Annotations](http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/1/manifest.json&annotationState=on)
 
 #### 松乃栄
 * Photo Mosaic
     * 目的: Photo Mosaic
     * 手法: IIIF
-    * 結果: http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://nakamura196.github.io/portal_pro/mosaic/output/manifest.json&sidePanelOptions=on
+    * 結果: [Miradorで見る](http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://nakamura196.github.io/portal_pro/mosaic/output/manifest.json&sidePanelOptions=on)
 
 
 ### 柏図書館
@@ -58,11 +58,11 @@
     * 目的: テキストデータを画像と関連づけて表示する。
     * 手法: IIIF, TEI
     * 結果1（御前落居記録）: 
-        * IIIF & TEI Viewer: https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/law/text/xml/d507a810-cff7-4168-bc10-70a32a55920f.xml&textDirection=vertical#dest_pos
-        * IIIF Annotations: http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/17/manifest.json&annotationState=on
+        * [IIIF & TEI Viewer](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/law/text/xml/d507a810-cff7-4168-bc10-70a32a55920f.xml&textDirection=vertical#dest_pos)
+        * [IIIF Annotations]( http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/17/manifest.json&annotationState=on)
     * 結果2（御前落居奉書）: 
-        * IIIF & TEI Viewer: https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/law/text/xml/4791f609-8567-48cd-96a2-9eb8157aac11.xml&textDirection=vertical#dest_pos
-        * IIIF Annotations: http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/18/manifest.json&annotationState=on
+        * [IIIF & TEI Viewer](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/law/text/xml/4791f609-8567-48cd-96a2-9eb8157aac11.xml&textDirection=vertical#dest_pos)
+        * [IIIF Annotations](http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/18/manifest.json&annotationState=on)
     
 ### 農学生命科学研究科・農学部
 #### 農学生命科学図書館コレクション
@@ -70,10 +70,12 @@
 * 建物鳥瞰圖の活用
     * 目的: 地図中の建物を移動する
     * 手法: IIIF, ICP, Storiiies
-        * IIIF Converter: https://purl.org/dhn/i3/conv/convert2manifest4storiiies.html?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256
+        * [IIIF Curation Viewer](http://codh.rois.ac.jp/software/iiif-curation-viewer/demo/?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256&lang=ja)
+        * [IIIF Converter](https://purl.org/dhn/i3/conv/convert2manifest4storiiies.html?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256)
     * 結果: 
-        * IIIF Curation Viewer: http://codh.rois.ac.jp/software/iiif-curation-viewer/demo/?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256&lang=ja
-        * IIIF Curation Comparison: http://iiif.nakamurasatoru.com/comp2/#/?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256
-        * Image Annotator: http://www.kanzaki.com/works/2016/pub/image-annotator?u=https://api.myjson.com/bins/1gkzpc
-        * Storiiies: https://storiiies.cogapp.com/viewer?manifest=https://api.myjson.com/bins/1gkzpc
-        * Storiiies 2: https://storiiies.cogapp.com/basic?manifest=https://api.myjson.com/bins/1gkzpc
+
+        * [IIIF Curation Comparison](http://iiif.nakamurasatoru.com/comp2/#/?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256)
+        * [Storiiies: Dynamic click-through](https://storiiies.cogapp.com/viewer?manifest=https://api.myjson.com/bins/1gkzpc)
+        * [Storiiies: Linear single page](https://storiiies.cogapp.com/basic?manifest=https://api.myjson.com/bins/1gkzpc)
+        * [Image Annotator](http://www.kanzaki.com/works/2016/pub/image-annotator?u=https://api.myjson.com/bins/1gkzpc)
+       
