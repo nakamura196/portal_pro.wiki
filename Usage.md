@@ -80,6 +80,12 @@
 #### 東京大学法学部法制史資料室所蔵コレクション
 
 * 翻刻テキストの活用
+    * 目的: テキストデータを画像と関連づけて表示する。また、構造化データを用いた可視化を行う。
+    * 手法: IIIF, TEI, 可視化
+    * 結果：[実験サイト](https://nakamura196.github.io/gozen/)
+    * 参考文献：Satoru Nakamura, Publication and Usage of TEI Data in UTokyo Digital Archives Development Project, The 18th annual Conference and Members Meeting of the Text Encoding Initiative Consortium, pp.232-233, 2018.
+
+* 翻刻テキストの活用
     * 目的: テキストデータを画像と関連づけて表示する。
     * 手法: IIIF, TEI
     * 結果1（御前落居記録）: 
