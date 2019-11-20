@@ -84,16 +84,6 @@
     * 手法: IIIF, TEI, 可視化
     * 結果：[実験サイト](https://nakamura196.github.io/gozen/)
     * 参考文献：Satoru Nakamura, Publication and Usage of TEI Data in UTokyo Digital Archives Development Project, The 18th annual Conference and Members Meeting of the Text Encoding Initiative Consortium, pp.232-233, 2018.
-
-* 翻刻テキストの活用
-    * 目的: テキストデータを画像と関連づけて表示する。
-    * 手法: IIIF, TEI
-    * 結果1（御前落居記録）: 
-        * [IIIF & TEI Viewer](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/law/text/xml/d507a810-cff7-4168-bc10-70a32a55920f.xml&textDirection=vertical#dest_pos)
-        * [IIIF Annotations]( http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/17/manifest.json&annotationState=on)
-    * 結果2（御前落居奉書）: 
-        * [IIIF & TEI Viewer](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/law/text/xml/4791f609-8567-48cd-96a2-9eb8157aac11.xml&textDirection=vertical#dest_pos)
-        * [IIIF Annotations](http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/18/manifest.json&annotationState=on)
     
 ### 農学生命科学研究科・農学部
 #### 農学生命科学図書館コレクション
