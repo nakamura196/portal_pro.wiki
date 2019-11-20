@@ -103,4 +103,12 @@
         * [Storiiies: Dynamic click-through](https://storiiies.cogapp.com/viewer?manifest=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
         * [Storiiies: Linear single page](https://storiiies.cogapp.com/basic?manifest=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
         * [Image Annotator](http://www.kanzaki.com/works/2016/pub/image-annotator?u=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
+
+
+***
        
+
+## ポータルの活用事例
+
+https://github.com/nakamura196/portal_pro/wiki/Gallery
+
