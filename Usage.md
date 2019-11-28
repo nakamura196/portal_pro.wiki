@@ -1,3 +1,11 @@
+![](https://raw.githubusercontent.com/wiki/nakamura196/portal_pro/images/standard.png)
+
+中村覚, 国立国会図書館をめぐるデータオープン化の現状と展望 ～データの利活用促進に向けた取組～ 利活用サービスの実際, Japan Open Science Summit 2019, 2019.5.27
+
+![](https://raw.githubusercontent.com/wiki/nakamura196/portal_pro/images/lod.png)
+
+前田朗, 中村覚, 東京大学学術資産等アーカイブズポータルの構築プロジェクト, Code4Lib JAPANカンファレンス2019, 2019.9.8
+
 ## コレクション別活用事例
 
 ### 附属図書館
