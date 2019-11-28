@@ -32,6 +32,9 @@
 <td width="50%"><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/calendar/#/">カレンダー検索</a><br/><br><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/calendar/#/"><img width="100%" src="https://fullcalendar.io/docs/showNonCurrentDates-false.png"/></a></td> -->
 <td width="50%"><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/poster/#/">ポスター検索</a><br>東京大学学術資産等アーカイブズポータルで公開されているポスターを一覧できます。<br/><br><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/poster/#/"><img width="100%" src="https://da.dl.itc.u-tokyo.ac.jp/portal/sites/default/files/styles/thumbnail/public/2019-05/1332748029645.jpg"/></a></td>
     </tr>
+<tr valign="top">
+<td width="50%"><a href="https://nakamura196.github.io/jpsearch/puzzle">Puzzle</a><br/><br><a href="https://nakamura196.github.io/jpsearch/puzzle"><img width="100%" src="https://raw.githubusercontent.com/wiki/nakamura196/jpsearch/images/puzzle.png"/></a></td>
+    </tr>
     </table>
 
 * ヒストグラム
