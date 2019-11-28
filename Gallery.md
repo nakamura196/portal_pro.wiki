@@ -30,9 +30,7 @@
         <td width="50%"><a href="https://observablehq.com/@nakamura196/zoomable-icicle">Zoomable Icicle</a><br>資料種別、コレクション、提供部局の関係の可視化<br/><br><a href="https://observablehq.com/@nakamura196/zoomable-icicle"><img width="100%" src="https://camo.githubusercontent.com/48f41725f95dad3f65f65e5f47c1b70e932be48c/687474703a2f2f64336a732e6f72672f65782f706172746974696f6e2d7a6f6f6d2e706e67"/></a></td>
 <!-- 
 <td width="50%"><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/calendar/#/">カレンダー検索</a><br/><br><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/calendar/#/"><img width="100%" src="https://fullcalendar.io/docs/showNonCurrentDates-false.png"/></a></td> -->
-    </tr>
-<tr valign="top">
-        <td width="50%"><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/poster/#/">ポスター検索</a><br>東京大学学術資産等アーカイブズポータルで公開されているポスターを一覧できます。<br/><br><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/poster/#/"><img width="100%" src="https://da.dl.itc.u-tokyo.ac.jp/portal/sites/default/files/styles/thumbnail/public/2019-05/1332748029645.jpg"/></a></td>
+<td width="50%"><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/poster/#/">ポスター検索</a><br>東京大学学術資産等アーカイブズポータルで公開されているポスターを一覧できます。<br/><br><a href="https://portal-pro.dl.itc.u-tokyo.ac.jp/poster/#/"><img width="100%" src="https://da.dl.itc.u-tokyo.ac.jp/portal/sites/default/files/styles/thumbnail/public/2019-05/1332748029645.jpg"/></a></td>
     </tr>
     </table>
 
