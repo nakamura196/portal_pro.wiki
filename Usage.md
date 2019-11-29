@@ -48,15 +48,13 @@
     * 結果: https://genji.dl.itc.u-tokyo.ac.jp/
 
 #### 田中芳男・博物学コレクション
-* 電子展示『捃拾帖』
-    * 目的: 貼り込み資料に対する検索
-    * 手法: IIIF
-    * 結果: https://kunshujo.dl.itc.u-tokyo.ac.jp/
+* 電子展示『捃拾帖』：貼り込み資料に対する検索
+    * https://kunshujo.dl.itc.u-tokyo.ac.jp/
+    * 中村 覚, IIIFとオープンデータを用いた『捃拾帖』内容検索システムの開発, デジタルアーカイブ学会誌   3(2) 155-158   2019年3月, http://dx.doi.org/https://doi.org/10.24506/jsda.3.2_155
 
-* 貼り込み資料画像検索プロトタイプ
-    * 目的: 深層学習を用いた貼り込み資料の自動抽出と物体認識、および類似画像検索
-    * 手法: IIIF
-    * 結果: http://kunshujo-i.dl.itc.u-tokyo.ac.jp/
+* 貼り込み資料画像検索プロトタイプ：深層学習を用いた貼り込み資料の自動抽出と物体認識、および類似画像検索
+    * http://kunshujo-i.dl.itc.u-tokyo.ac.jp/
+    * NAKAMURA Satoru, Development of Content Retrieval System of Scrapbook “Kunshujo” using IIIF and Deep Learning, 2019 IIIF Conference      2019年6月, https://iiif.io/event/2019/goettingen/program/38/
 
 #### 百鬼夜行図
 * 妖怪キュレーション
@@ -65,18 +63,16 @@
     * 結果: TBD
 
 #### 松乃栄
-* Photo Mosaic
-    * 目的: Photo Mosaic
-    * 手法: IIIF
-    * 結果: [Miradorで見る](http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://nakamura196.github.io/portal_pro/mosaic/output/manifest.json&sidePanelOptions=on)
+
+* ニューラルスタイル変換
+    * [Miradorで見る]https://nakamura196.github.io/genji/mirador2/index.html?manifest=https://api.myjson.com/bins/1aozay;https://api.myjson.com/bins/1aozay
+    * 参考：https://github.com/keras-team/keras
 
 #### 明・弘治十八年八月二十日勅命
-* 翻刻テキストの活用
-    * 目的: 翻刻テキストを画像と関連づけて表示する。
-    * 手法: IIIF, TEI
-    * 結果: 
-        * [IIIF & TEI Viewer（アノテーション付き）]( https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/chokumei/text/xml/43f80fa0-cc5d-45fe-9dee-152196995b92.xml&textDirection=vertical#dest_pos)
-        * [IIIF Annotations](http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/1/manifest.json&annotationState=on)
+
+* IIIF画像とTEIテキストの関連づけ
+    * [IIIF & TEI Viewer（アノテーション付き）]( https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/chokumei/text/xml/43f80fa0-cc5d-45fe-9dee-152196995b92.xml&textDirection=vertical#dest_pos)
+    * [IIIF Annotations](http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/1/manifest.json&annotationState=on)
 
 ### 柏図書館
 #### 平賀譲デジタルアーカイブ
