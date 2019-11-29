@@ -50,14 +50,17 @@
     * http://kunshujo-i.dl.itc.u-tokyo.ac.jp/
     * NAKAMURA Satoru, Development of Content Retrieval System of Scrapbook “Kunshujo” using IIIF and Deep Learning, 2019 IIIF Conference      2019年6月, https://iiif.io/event/2019/goettingen/program/38/
 
+<!-- 
 * Pinterestへのアップロード
     * https://www.pinterest.jp/na_kamura_1263/捃拾帖/
+    -->
 
 #### 百鬼夜行図
 
 * 妖怪キュレーション: 複数の機関で公開されている資料の比較
-    * http://icc.jp-r.com/app/#/?curation=https://mp.ex.nii.ac.jp/api/curation/json/61c9cf4e-add9-47c3-9b60-9e9d42959687
+    * http://icc.jp-r.com/app/#/?curation=https://mp.ex.nii.ac.jp/api/curation/json/528810d2-4e28-4a46-910c-c9b517f86943
     * 参考: 顔貌コレクション http://codh.rois.ac.jp/face/
+    * 参考: 怪異・妖怪画像データベース http://www.nichibun.ac.jp/YoukaiGazouMenu/
 
 #### 松乃栄
 
@@ -74,32 +77,24 @@
 ### 柏図書館
 #### 平賀譲デジタルアーカイブ
 
-* 翻刻テキストの活用
+* 軍艦オントロジーの構築
+    * [試作サイト](https://nakamura196.github.io/hiraga_lod/ontology/)
+    * 中村覚, Linked Dataを用いた軍艦オントロジーの構築と平賀譲デジタルアーカイブへの活用, 人文科学とコンピュータシンポジウム2017   2017 133-138   2017年12月, http://id.nii.ac.jp/1001/00184647/
 
 
 ### 法学政治学研究科・法学部
 #### 東京大学法学部法制史資料室所蔵コレクション
 
-* 翻刻テキストの活用
-    * 目的: テキストデータを画像と関連づけて表示する。また、構造化データを用いた可視化を行う。
-    * 手法: IIIF, TEI, 可視化
-    * 結果：[実験サイト](https://nakamura196.github.io/gozen/)
+* 御前落居記録に関するデータの可視化
+    * [試作サイト](https://nakamura196.github.io/gozen/)
     * 参考文献：Satoru Nakamura, Publication and Usage of TEI Data in UTokyo Digital Archives Development Project, The 18th annual Conference and Members Meeting of the Text Encoding Initiative Consortium, pp.232-233, 2018.
     
 ### 農学生命科学研究科・農学部
 #### 農学生命科学図書館コレクション
 
-* 建物鳥瞰圖の活用
-    * 目的: 地図中の建物を移動する
-    * 手法: IIIF, ICP, Storiiies
-        * [IIIF Curation Viewer](http://codh.rois.ac.jp/software/iiif-curation-viewer/demo/?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256&lang=ja)
-        * [IIIF Converter](https://purl.org/dhn/i3/conv/convert2manifest4storiiies.html?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256)
-    * 結果: 
-
-        * [IIIF Curation Comparison](http://iiif.nakamurasatoru.com/comp2/#/?curation=https://mp.ex.nii.ac.jp/api/curation/json/e7cc6ba5-1bf6-4a64-9111-bbfad9ccd256)
-        * [Storiiies: Dynamic click-through](https://storiiies.cogapp.com/viewer?manifest=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
-        * [Storiiies: Linear single page](https://storiiies.cogapp.com/basic?manifest=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
-        * [Image Annotator](http://www.kanzaki.com/works/2016/pub/image-annotator?u=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
+* IIIFを用いた建物鳥瞰圖の移動
+    * [Storiiiesで見る](https://storiiies.cogapp.com/viewer?manifest=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
+    * 参考：https://storiiies.cogapp.com/
 
 
 ***
