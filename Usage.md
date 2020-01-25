@@ -8,9 +8,9 @@
 
 ## コレクション別活用例
 
-### 附属図書館
+### アジア研究図書館
 
-#### U-PARL漢籍・碑帖拓本資料
+#### 碑帖拓本コレクション
 
 * 法帖の異版比較支援プロトタイプシステム
     <!-- * [試作サイト](https://nakamura196.github.io/narita/) -->
@@ -20,6 +20,12 @@
 * 千字文に対するIIIF画像とTEIテキストの関連づけ
     * [IIIF & TEI Viewerでみる](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/uparl/text/xml/4766a434-369e-4c07-8f28-39dc0989f19b.xml&textDirection=vertical#dest_pos)
 
+#### Digital Resources for Egyptian Studies
+
+* Hieratische Paläographie DB
+    * https://moeller.jinsha.tsukuba.ac.jp/
+    * A retrieval system for hieratic scripts; it uses IIIF format images (owned by the Asian Research Library of the University of Tokyo) of Georg Möller's Hieratische Paläographie (1909–36).
+    * Masakatsu Nagai, Toshihito Waki, Yona Takahashi, Satoru Nakamura, Update: Hieratic Database Project (with IIIF system), Ägyptologische „Binsen“-Weisheiten IV   2019年12月11日, https://aku.uni-mainz.de/aegyptologische-binsen-weisheiten-iv/
 
 ### 総合図書館
 
