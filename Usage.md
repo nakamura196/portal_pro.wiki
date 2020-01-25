@@ -87,7 +87,6 @@
     * [試作サイト](https://nakamura196.github.io/hiraga_lod/ontology/)
     * 中村覚, Linked Dataを用いた軍艦オントロジーの構築と平賀譲デジタルアーカイブへの活用, 人文科学とコンピュータシンポジウム2017   2017 133-138   2017年12月, http://id.nii.ac.jp/1001/00184647/
 
-
 ### 法学政治学研究科・法学部
 #### 東京大学法学部法制史資料室所蔵コレクション
 
@@ -102,6 +101,13 @@
     * [Storiiiesでみる](https://storiiies.cogapp.com/viewer?manifest=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
     * 参考：https://storiiies.cogapp.com/
 
+### 教育学研究科・教育学部
+#### 富士川文庫
+
+* 富士川文庫デジタル連携プロジェクト
+    * http://www.kulib.kyoto-u.ac.jp/rdl/digital_fujikawa/
+    * 京都大学図書館機構と慶應義塾大学メディアセンターによる、富士川文庫のWeb上での統合を目指したプロジェクト
+    * 西岡千文. IIIFを利用した富士川文庫資料の再統合の試み, じんもんこん2018論文集, Vol.2018, pp.291-296, 2018.12.
 
 ***
        
