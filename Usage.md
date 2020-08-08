@@ -64,7 +64,7 @@
 #### 百鬼夜行図
 
 * 複数の機関で公開されている資料の比較
-    * [試作サイト](http://icc.jp-r.com/app/#/?curation=https://mp.ex.nii.ac.jp/api/curation/json/528810d2-4e28-4a46-910c-c9b517f86943)
+    * [試作サイト](https://nakamura196.github.io/icc2/?curation=https://mp.ex.nii.ac.jp/api/curation/json/528810d2-4e28-4a46-910c-c9b517f86943)
     * 参考: 顔貌コレクション http://codh.rois.ac.jp/face/
     * 参考: 怪異・妖怪画像データベース http://www.nichibun.ac.jp/YoukaiGazouMenu/
 
