@@ -68,6 +68,11 @@
     * 参考: 顔貌コレクション http://codh.rois.ac.jp/face/
     * 参考: 怪異・妖怪画像データベース http://www.nichibun.ac.jp/YoukaiGazouMenu/
 
+#### ピラネージ画像データベース Opere di Giovanni Battista Piranesi
+
+* ピラネージ画像データベース拡張版：ローマ地図や地名からの検索、主題別の検索、コンコーダンス表、碑文情報といったリニューアル前のDBにあった機能の復活
+    * https://piranesi.dl.itc.u-tokyo.ac.jp/
+
 #### 松乃栄
 
 * ニューラルスタイル変換
@@ -79,6 +84,11 @@
 * IIIF画像とTEIテキストの関連づけ
     * [IIIF & TEI Viewerでみる](https://tei-eaj.github.io/aozora_tei/tools/visualization/facs/?url=https://archdataset.dl.itc.u-tokyo.ac.jp/collections/chokumei/text/xml/43f80fa0-cc5d-45fe-9dee-152196995b92.xml&textDirection=vertical#dest_pos)
     * [Miradorでアノテーションをみる](http://da.dl.itc.u-tokyo.ac.jp/mirador/?manifest=https://iiif.dl.itc.u-tokyo.ac.jp/omekac/oa/collections/1/manifest.json&annotationState=on)
+
+#### Fragment of an Address to the Jews
+
+* 透過光画像を使ったIIIFアプリケーション
+    * https://utda.github.io/shelly/
 
 ### 柏図書館
 #### 平賀譲デジタルアーカイブ
@@ -93,6 +103,13 @@
 * 御前落居記録に関するデータの可視化
     * [試作サイト](https://nakamura196.github.io/gozen/)
     * Satoru Nakamura, Publication and Usage of TEI Data in UTokyo Digital Archives Development Project, The 18th annual Conference and Members Meeting of the Text Encoding Initiative Consortium, pp.232-233, 2018.
+
+### 工学系研究科・工学部, 総合文化研究科・教養学部
+
+#### 大日本海志編纂資料
+
+* 「起絵図」のIIIF実装
+    * https://utda.github.io/kaishi/
     
 ### 農学生命科学研究科・農学部
 #### 農学生命科学図書館コレクション
