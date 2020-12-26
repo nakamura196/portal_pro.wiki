@@ -117,6 +117,9 @@
 * IIIFを用いた建物鳥瞰圖の移動
     * [Storiiiesでみる](https://storiiies.cogapp.com/viewer?manifest=https://nakamura196.github.io/portal_pro/usage/agriculture/manifest.json)
     * 参考：https://storiiies.cogapp.com/
+    * 参考2：[ICVでみる](http://codh.rois.ac.jp/software/iiif-curation-viewer/demo/?curation=https://nakamura196.github.io/portal_pro/usage/agriculture/curation.json&mode=annotation)
+    * 参考3：[ICMSでみる](http://toyo-bunko.github.io/app-suikeichuuzu/map/?curation=https://nakamura196.github.io/portal_pro/usage/agriculture/curation.json)
+    * 参考4：[ICCでみる](https://nakamura196.github.io/icc2/search/?u=https://nakamura196.github.io/portal_pro/usage/agriculture/curation.json)
 
 ### 教育学研究科・教育学部
 #### 富士川文庫
